@@ -14,3 +14,6 @@ __pycache__/
 
 # OS cruft
 .DS_Store
+
+# Large local PDF attachments — kept local only, not pushed
+*.pdf
